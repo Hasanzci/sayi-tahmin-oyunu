@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayı Tahmin Oyunu - Tam Sürüm</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sayı Tahmin Oyunu</h1>
+        <p class="subtitle" id="gameSubtitle">Zorluk seviyesini seçerek oyuna başla!</p>
+
+        <!-- Zorluk Seçim Ekranı -->
+        <div id="difficultyMenu" class="difficulty-menu">
+            <button class="diff-btn" data-level="easy">Kolay (1-50 | 10 Hak)</button>
+            <button class="diff-btn" data-level="medium">Orta (1-100 | 7 Hak)</button>
+            <button class="diff-btn" data-level="hard">Zor (1-200 | 5 Hak)</button>
+        </div>
+
+        <!-- Oyun Ekranı -->
+        <div id="gameScreen" class="hidden">
+            <div class="stats-top">
+                <div class="lives">Can: <span id="livesCount">0</span> ❤️</div>
+                <div class="high-score">En İyi Skor: <span id="highScoreText">-</span></div>
+            </div>
+
+            <div class="game-area">
+                <input type="number" id="guessInput" placeholder="Tahmininiz..." autofocus>
+                <button id="guessBtn">Tahmin Et</button>
+            </div>
+
+            <div id="feedback" class="feedback hidden"></div>
+
+            <div class="stats">
+                <p>Kullanılan Hak: <span id="attemptCount">0</span></p>
+            </div>
+
+            <div class="action-buttons">
+                <button id="restartBtn" class="hidden">Yeniden Oyna</button>
+                <button id="changeDiffBtn" class="secondary-btn hidden">Zorluğu Değiştir</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
